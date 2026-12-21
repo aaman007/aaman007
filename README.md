@@ -2,7 +2,7 @@
 
 - 🌱 I’m currently re-learning non-Google technologies
 
-- 🛠️ Background and career history is available on [aaman007.github.io](https:://aaman007.github.io) and [LinkedIn](https://linkedin.com/in/aaman007) profile
+- 🛠️ Background and career history is available on [aaman007.github.io](https://aaman007.github.io) and [LinkedIn](https://linkedin.com/in/aaman007) profile
 
 - 📫 For more details, reach out to me at **aaman.sunny007@gmail.com**
 
